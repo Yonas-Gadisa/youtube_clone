@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>YouTube Clone</title>
+</head>
+<body>
+
+    <nav class="topbar flex-div">
+        <div class="nav-left flex-div">
+            <img src="./images/menu.png" alt="Menu" class="menu">
+            <img src="./images/logo.png" alt="YouTube" class="logo">
+        </div>
+
+        <div class="nav-middle flex-div">
+            <div class="search-box flex-div">
+                <input type="text" placeholder="Search">
+                <img src="images/search.png" alt="Search">
+            </div>
+            <img src="images/mic.png" alt="Voice Search" class="mic-icon">
+        </div>
+
+        <div class="nav-right flex-div">
+            <img src="images/upload.png" alt="Create">
+            <img src="images/more.png" alt="Apps">
+            <img src="images/notification.png" alt="Notifications">
+            <img src="images/your.jpg" alt="User" class="user-icon">
+        </div>
+    </nav>
+
+    <div class="app-shell">
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <a href="" class="nav-item">
+                    <img src="images/home.png" alt="Home">
+                    <span>Home</span>
+                </a>
+                <a href="" class="nav-item">
+                    <img src="images/home.png" alt="Shorts">
+                    <span>Shorts</span>
+                </a>
+                <a href="" class="nav-item">
+                    <img src="images/home.png" alt="Subscriptions">
+                    <span>Subscriptions</span>
+                </a>
+            </div>
+
+            <div class="sidebar-section">
+                <a href="" class="nav-item">
+                    <img src="images/home.png" alt="Library">
+                    <span>Library</span>
+                </a>
+                <a href="" class="nav-item">
+                    <img src="images/home.png" alt="History">
+                    <span>History</span>
+                </a>
+                <a href="" class="nav-item">
+                    <img src="images/home.png" alt="Watch later">
+                    <span>Watch later</span>
+                </a>
+            </div>
+
+            <div class="sidebar-section">
+                <p class="sidebar-heading">Subscriptions</p>
+                <a href="" class="channel-item">
+                    <img src="images/your.jpg" alt="Channel" class="channel-icon-small">
+                    <span>TechTalk</span>
+                </a>
+                <a href="" class="channel-item">
+                    <img src="images/your.jpg" alt="Channel" class="channel-icon-small">
+                    <span>Aster Abebe</span>
+                </a>
+                <a href="" class="channel-item">
+                    <img src="images/your.jpg" alt="Channel" class="channel-icon-small">
+                    <span>PUBG MOBILE</span>
+                </a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="chips-row">
+                <button class="chip">All</button>
+                <button class="chip">Music</button>
+                <button class="chip">Music of Ethiopia</button>
+                <button class="chip">Mixes</button>
+                <button class="chip">Source code</button>
+                <button class="chip">Computer programming</button>
+                <button class="chip">Live</button>
+                <button class="chip">Campfires</button>
+            </div>
+
+            <section class="video-grid">
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">15:04</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Gospel Singer Helina Dawit Live Worship</h3>
+                            <p class="video-channel">Helina Dawit</p>
+                            <p class="video-stats">170K views • 2 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">1:38:57</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Create A Website Like YouTube Using HTML CSS JS</h3>
+                            <p class="video-channel">GreatStack</p>
+                            <p class="video-stats">643K views • 4 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/virtual machines.avif" alt="Video thumbnail">
+                        <span class="duration">21:18</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">UNREAL! Uzbekistan Cooks 500 KG of Pilaf</h3>
+                            <p class="video-channel">COOL DADDY</p>
+                            <p class="video-stats">14M views • 9 months ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/system design.avif" alt="Video thumbnail">
+                        <span class="duration">45:20</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">System Design Interview Tips</h3>
+                            <p class="video-channel">Dev Masters</p>
+                            <p class="video-stats">1.2M views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/work on you self.avif" alt="Video thumbnail">
+                        <span class="duration">18:35</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Self Improvement Guide 2024</h3>
+                            <p class="video-channel">Motivation Hub</p>
+                            <p class="video-stats">732K views • 5 days ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">9:50</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Quick Web Development Tips</h3>
+                            <p class="video-channel">Code with Me</p>
+                            <p class="video-stats">589K views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">12:45</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Top 10 Programming Languages in 2024</h3>
+                            <p class="video-channel">Tech World</p>
+                            <p class="video-stats">1M views • 2 weeks ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">15:04</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Gospel Singer Helina Dawit Live Worship</h3>
+                            <p class="video-channel">Helina Dawit</p>
+                            <p class="video-stats">170K views • 2 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">1:38:57</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Create A Website Like YouTube Using HTML CSS JS</h3>
+                            <p class="video-channel">GreatStack</p>
+                            <p class="video-stats">643K views • 4 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/virtual machines.avif" alt="Video thumbnail">
+                        <span class="duration">21:18</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">UNREAL! Uzbekistan Cooks 500 KG of Pilaf</h3>
+                            <p class="video-channel">COOL DADDY</p>
+                            <p class="video-stats">14M views • 9 months ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/system design.avif" alt="Video thumbnail">
+                        <span class="duration">45:20</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">System Design Interview Tips</h3>
+                            <p class="video-channel">Dev Masters</p>
+                            <p class="video-stats">1.2M views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/work on you self.avif" alt="Video thumbnail">
+                        <span class="duration">18:35</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Self Improvement Guide 2024</h3>
+                            <p class="video-channel">Motivation Hub</p>
+                            <p class="video-stats">732K views • 5 days ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">9:50</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Quick Web Development Tips</h3>
+                            <p class="video-channel">Code with Me</p>
+                            <p class="video-stats">589K views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">12:45</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Top 10 Programming Languages in 2024</h3>
+                            <p class="video-channel">Tech World</p>
+                            <p class="video-stats">1M views • 2 weeks ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">15:04</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Gospel Singer Helina Dawit Live Worship</h3>
+                            <p class="video-channel">Helina Dawit</p>
+                            <p class="video-stats">170K views • 2 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">1:38:57</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Create A Website Like YouTube Using HTML CSS JS</h3>
+                            <p class="video-channel">GreatStack</p>
+                            <p class="video-stats">643K views • 4 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/virtual machines.avif" alt="Video thumbnail">
+                        <span class="duration">21:18</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">UNREAL! Uzbekistan Cooks 500 KG of Pilaf</h3>
+                            <p class="video-channel">COOL DADDY</p>
+                            <p class="video-stats">14M views • 9 months ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/system design.avif" alt="Video thumbnail">
+                        <span class="duration">45:20</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">System Design Interview Tips</h3>
+                            <p class="video-channel">Dev Masters</p>
+                            <p class="video-stats">1.2M views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/work on you self.avif" alt="Video thumbnail">
+                        <span class="duration">18:35</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Self Improvement Guide 2024</h3>
+                            <p class="video-channel">Motivation Hub</p>
+                            <p class="video-stats">732K views • 5 days ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">9:50</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Quick Web Development Tips</h3>
+                            <p class="video-channel">Code with Me</p>
+                            <p class="video-stats">589K views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">12:45</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Top 10 Programming Languages in 2024</h3>
+                            <p class="video-channel">Tech World</p>
+                            <p class="video-stats">1M views • 2 weeks ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">15:04</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Gospel Singer Helina Dawit Live Worship</h3>
+                            <p class="video-channel">Helina Dawit</p>
+                            <p class="video-stats">170K views • 2 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">1:38:57</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Create A Website Like YouTube Using HTML CSS JS</h3>
+                            <p class="video-channel">GreatStack</p>
+                            <p class="video-stats">643K views • 4 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/virtual machines.avif" alt="Video thumbnail">
+                        <span class="duration">21:18</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">UNREAL! Uzbekistan Cooks 500 KG of Pilaf</h3>
+                            <p class="video-channel">COOL DADDY</p>
+                            <p class="video-stats">14M views • 9 months ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/system design.avif" alt="Video thumbnail">
+                        <span class="duration">45:20</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">System Design Interview Tips</h3>
+                            <p class="video-channel">Dev Masters</p>
+                            <p class="video-stats">1.2M views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/work on you self.avif" alt="Video thumbnail">
+                        <span class="duration">18:35</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Self Improvement Guide 2024</h3>
+                            <p class="video-channel">Motivation Hub</p>
+                            <p class="video-stats">732K views • 5 days ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">9:50</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Quick Web Development Tips</h3>
+                            <p class="video-channel">Code with Me</p>
+                            <p class="video-stats">589K views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">12:45</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Top 10 Programming Languages in 2024</h3>
+                            <p class="video-channel">Tech World</p>
+                            <p class="video-stats">1M views • 2 weeks ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">15:04</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Gospel Singer Helina Dawit Live Worship</h3>
+                            <p class="video-channel">Helina Dawit</p>
+                            <p class="video-stats">170K views • 2 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">1:38:57</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Create A Website Like YouTube Using HTML CSS JS</h3>
+                            <p class="video-channel">GreatStack</p>
+                            <p class="video-stats">643K views • 4 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/virtual machines.avif" alt="Video thumbnail">
+                        <span class="duration">21:18</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">UNREAL! Uzbekistan Cooks 500 KG of Pilaf</h3>
+                            <p class="video-channel">COOL DADDY</p>
+                            <p class="video-stats">14M views • 9 months ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/system design.avif" alt="Video thumbnail">
+                        <span class="duration">45:20</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">System Design Interview Tips</h3>
+                            <p class="video-channel">Dev Masters</p>
+                            <p class="video-stats">1.2M views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/work on you self.avif" alt="Video thumbnail">
+                        <span class="duration">18:35</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Self Improvement Guide 2024</h3>
+                            <p class="video-channel">Motivation Hub</p>
+                            <p class="video-stats">732K views • 5 days ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">9:50</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Quick Web Development Tips</h3>
+                            <p class="video-channel">Code with Me</p>
+                            <p class="video-stats">589K views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">12:45</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Top 10 Programming Languages in 2024</h3>
+                            <p class="video-channel">Tech World</p>
+                            <p class="video-stats">1M views • 2 weeks ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">15:04</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Gospel Singer Helina Dawit Live Worship</h3>
+                            <p class="video-channel">Helina Dawit</p>
+                            <p class="video-stats">170K views • 2 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">1:38:57</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Create A Website Like YouTube Using HTML CSS JS</h3>
+                            <p class="video-channel">GreatStack</p>
+                            <p class="video-stats">643K views • 4 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/virtual machines.avif" alt="Video thumbnail">
+                        <span class="duration">21:18</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">UNREAL! Uzbekistan Cooks 500 KG of Pilaf</h3>
+                            <p class="video-channel">COOL DADDY</p>
+                            <p class="video-stats">14M views • 9 months ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/system design.avif" alt="Video thumbnail">
+                        <span class="duration">45:20</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">System Design Interview Tips</h3>
+                            <p class="video-channel">Dev Masters</p>
+                            <p class="video-stats">1.2M views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/work on you self.avif" alt="Video thumbnail">
+                        <span class="duration">18:35</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Self Improvement Guide 2024</h3>
+                            <p class="video-channel">Motivation Hub</p>
+                            <p class="video-stats">732K views • 5 days ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">9:50</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Quick Web Development Tips</h3>
+                            <p class="video-channel">Code with Me</p>
+                            <p class="video-stats">589K views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">12:45</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Top 10 Programming Languages in 2024</h3>
+                            <p class="video-channel">Tech World</p>
+                            <p class="video-stats">1M views • 2 weeks ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">15:04</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Gospel Singer Helina Dawit Live Worship</h3>
+                            <p class="video-channel">Helina Dawit</p>
+                            <p class="video-stats">170K views • 2 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">1:38:57</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Create A Website Like YouTube Using HTML CSS JS</h3>
+                            <p class="video-channel">GreatStack</p>
+                            <p class="video-stats">643K views • 4 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/virtual machines.avif" alt="Video thumbnail">
+                        <span class="duration">21:18</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">UNREAL! Uzbekistan Cooks 500 KG of Pilaf</h3>
+                            <p class="video-channel">COOL DADDY</p>
+                            <p class="video-stats">14M views • 9 months ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/system design.avif" alt="Video thumbnail">
+                        <span class="duration">45:20</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">System Design Interview Tips</h3>
+                            <p class="video-channel">Dev Masters</p>
+                            <p class="video-stats">1.2M views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/work on you self.avif" alt="Video thumbnail">
+                        <span class="duration">18:35</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Self Improvement Guide 2024</h3>
+                            <p class="video-channel">Motivation Hub</p>
+                            <p class="video-stats">732K views • 5 days ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">9:50</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Quick Web Development Tips</h3>
+                            <p class="video-channel">Code with Me</p>
+                            <p class="video-stats">589K views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">12:45</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Top 10 Programming Languages in 2024</h3>
+                            <p class="video-channel">Tech World</p>
+                            <p class="video-stats">1M views • 2 weeks ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">15:04</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Gospel Singer Helina Dawit Live Worship</h3>
+                            <p class="video-channel">Helina Dawit</p>
+                            <p class="video-stats">170K views • 2 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">1:38:57</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Create A Website Like YouTube Using HTML CSS JS</h3>
+                            <p class="video-channel">GreatStack</p>
+                            <p class="video-stats">643K views • 4 years ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/virtual machines.avif" alt="Video thumbnail">
+                        <span class="duration">21:18</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">UNREAL! Uzbekistan Cooks 500 KG of Pilaf</h3>
+                            <p class="video-channel">COOL DADDY</p>
+                            <p class="video-stats">14M views • 9 months ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/system design.avif" alt="Video thumbnail">
+                        <span class="duration">45:20</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">System Design Interview Tips</h3>
+                            <p class="video-channel">Dev Masters</p>
+                            <p class="video-stats">1.2M views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/work on you self.avif" alt="Video thumbnail">
+                        <span class="duration">18:35</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Self Improvement Guide 2024</h3>
+                            <p class="video-channel">Motivation Hub</p>
+                            <p class="video-stats">732K views • 5 days ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/anta beca.avif" alt="Video thumbnail">
+                        <span class="duration">9:50</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Quick Web Development Tips</h3>
+                            <p class="video-channel">Code with Me</p>
+                            <p class="video-stats">589K views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/Harrypotter.avif" alt="Video thumbnail">
+                        <span class="duration">12:45</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">Top 10 Programming Languages in 2024</h3>
+                            <p class="video-channel">Tech World</p>
+                            <p class="video-stats">1M views • 2 weeks ago</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail-container">
+                        <img src="./video cards/system design.avif" alt="Video thumbnail">
+                        <span class="duration">45:20</span>
+                    </div>
+                    <div class="video-meta-row">
+                        <img src="images/your.jpg" alt="Channel" class="video-avatar">
+                        <div class="video-text">
+                            <h3 class="video-title">System Design Interview Tips</h3>
+                            <p class="video-channel">Dev Masters</p>
+                            <p class="video-stats">1.2M views • 1 week ago</p>
+                        </div>
+                    </div>
+                </article>
+
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
